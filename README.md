@@ -220,7 +220,7 @@ These files document an alternative deployment/database integration path. The cu
 
 ## 👩‍💻 Author
 
-**Kelly Engalnd(Fourie)**  
+**Kelly-Leigh England(Fourie)**  
 GitHub: [@Kellyleigh](https://github.com/Kellyleigh)
 
 ---
